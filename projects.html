@@ -25,6 +25,22 @@
 <h1>Research Directions</h1>
 </div>
 
+<h2>LLM Post-training</h2>
+<p>Post-training is how pretrained large language models learn to reason, follow human preferences, and act as agents. Reinforcement learning is central to this stage, but RL for LLMs faces familiar questions at a new scale: how to explore efficiently, how to learn from preference feedback, how to use compute well at training and inference time, and when training actually generalizes. We bring principled RL ideas to these problems and design post-training algorithms that are both theoretically sound and practical at scale.
+<ul>
+<li><p>[<a href="https://arxiv.org/abs/2502.00666" target="_blank">Neurips 2025</a>] Preference-based exploration for online RLHF that avoids the exponential dependence on reward scale.
+</p></li>
+<li><p>[<a href="https://arxiv.org/pdf/2505.20686" target="_blank">Neurips 2025</a>] Optimal advantage regression speeds up RL training for LLM reasoning.
+</p></li>
+<li><p>[<a href="https://arxiv.org/pdf/2510.00237" target="_blank">Preprint 2025</a>] Revisiting the common belief that SFT memorizes while RL generalizes.
+</p></li>
+<li><p>[<a href="https://arxiv.org/pdf/2602.04089" target="_blank">Preprint 2026</a>] Cross-episode meta-RL teaches LLMs to learn online, in context.
+</p></li>
+<li><p>[<a href="https://openreview.net/pdf?id=D1OtiCVcjn" target="_blank">ICLR 2027</a>, <a href="https://openreview.net/pdf?id=sHe1G2Bj2B" target="_blank">ICLR 2027</a>] Provably efficient test-time alignment, and training policies tailored to inference-time objectives.
+</p></li>
+</ul>
+</p>
+
 <h2>Representation Learning in RL</h2>
 <p>Representation learning is a way to transform high-dimensional observation to low-dimensional embeddings to enable efficient learning, essentially a fancier name for dimension reduction. Many believe that deep nets are doing representation learning implicitly to achieve good generalization with relatively small training data. In contrast, we design methods to explicitly construct representations, which enable efficient exploration in RL and tractable learning in many challenging settings such as multi-player games and partially observatble environments.
 <ul>
